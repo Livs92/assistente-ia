@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Assistente de IA</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🤖 Assistente de IA</h1>
+  </header>
+
+  <main>
+    <label for="apiKey">🔑 API do Google Gemini:</label>
+    <input type="password" id="apiKey" placeholder="Cole sua chave de API aqui" />
+
+    <div class="chat-container" id="chatContainer"></div>
+
+    <label for="pergunta"> Como posso te ajudar hoje? 😉 </label>
+    <textarea id="pergunta" placeholder="Digite sua pergunta" rows="3"></textarea>
+
+    <div class="botoes">
+      <button id="perguntar">🔎 Perguntar</button>
+      <button id="limpar" style="display: none;">🧹 Limpar</button>
+      <button id="copiar" style="display: none;">📋 Copiar Resposta</button>
+    </div>
+
+    <div id="loading" class="oculto">⏳ Carregando...</div>
+    <div id="erro" class="oculto"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
