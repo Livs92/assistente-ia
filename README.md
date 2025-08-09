@@ -25,4 +25,3 @@ Você digita uma pergunta, o app envia para a IA e exibe a resposta, com opçõe
 
 ### Clonar o repositório
 git clone https://github.com/Livs92/assistente-ia.git
-cd assistente-ia
